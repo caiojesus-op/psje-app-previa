@@ -2,7 +2,7 @@
 // Páginas: rede primeiro (conteúdo sempre atual), cópia salva se estiver sem internet.
 // Arquivos (CSS, JS, imagens): cópia salva primeiro, rede se faltar.
 // Endereços de fora do site (YouTube, Facebook, Restream, mapas) nunca são guardados.
-var VERSAO = 'psje-v2';
+var VERSAO = 'psje-v3';
 var BASE = new URL('./', self.location).href;
 var SHELL = [
   './',
